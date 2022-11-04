@@ -1,4 +1,4 @@
-# How to install
+# Installation
 1. Open the site in Safari.
 2. Click on the Share Icon, then `Add to Home Screen`.
 ![B5E773DA-5A47-462A-A33A-3FF26605CAEE](https://user-images.githubusercontent.com/68365423/199870852-dd549414-33d9-415d-94fa-ca6640f7bc82.jpeg)
