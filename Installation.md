@@ -11,3 +11,9 @@ Has a large ui bar on top when playing games.
 When exiting app, the sound stops. You have to close the app in the app switcher and reopen it to fix.
 # Windows (Shortcut)
 1. Go to the [download site](https://gamesandstuffdl--letsgoaway.repl.co).
+2. The launcher will **automatically download to your device**.
+3. **Double-Click** on the downloaded launcher.
+4. It may show up with a message saying that it has been stopped from running. Just **uncheck the box** that says `Always ask before opening this file` and click **Run**.
+# Xbox
+**THIS WILL NOT WORK ON XBOX 360 OR LOWER.**
+1. Open Microsoft Edge. If you do not have Microsoft Edge downloaded, download it from the Microsoft Store.
