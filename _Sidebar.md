@@ -1,3 +1,4 @@
 # Install
 [iOS](https://github.com/ethpsa09/gamesandstuff/wiki/Installation#iOS)
-[https://github.com/ethpsa09/gamesandstuff/wiki/Installation#windows-shortcut](Windows)
+[Windows (Shortcut)](https://github.com/ethpsa09/gamesandstuff/wiki/Installation#windows-shortcut)
+[Xbox](https://github.com/ethpsa09/gamesandstuff/wiki/Installation#xbox)
