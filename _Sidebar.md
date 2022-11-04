@@ -1,2 +1,2 @@
-# Platforms
-[iOS](https://github.com/ethpsa09/gamesandstuff/wiki/iOS)
+# Install
+[iOS](https://github.com/ethpsa09/gamesandstuff/wiki/Installation#iOS)
