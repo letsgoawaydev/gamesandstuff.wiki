@@ -9,3 +9,5 @@
 Has a large ui bar on top when playing games.
 ![9820E404-957F-47B6-8746-D318F9634443](https://user-images.githubusercontent.com/68365423/199873018-c1b36097-2af3-4447-9309-944f2378ae9e.png)
 When exiting app, the sound stops. You have to close the app in the app switcher and reopen it to fix.
+# Windows (Shortcut)
+1. Go to the [download site](https://gamesandstuffdl--letsgoaway.repl.co).
