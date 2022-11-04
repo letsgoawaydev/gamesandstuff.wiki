@@ -16,4 +16,6 @@ When exiting app, the sound stops. You have to close the app in the app switcher
 4. It may show up with a message saying that it has been stopped from running. Just **uncheck the box** that says `Always ask before opening this file` and click **Run**.
 # Xbox
 **THIS WILL NOT WORK ON XBOX 360 OR LOWER.**
-1. Open Microsoft Edge. If you do not have Microsoft Edge downloaded, download it from the Microsoft Store.
+1. Open Microsoft Edge.
+2. Enter in the link `https://gamesandstuff.letsgoaway.repl.co`.
+3. To remove the border, go to `Settings > Display & Sound > Video Output > Video Fidelity & Overscan > Overscan border`.
