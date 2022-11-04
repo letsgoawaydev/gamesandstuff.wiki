@@ -5,3 +5,7 @@
 3. Click `Add`.
 ![B43AE66D-2950-4F07-87B6-F37B5CFAEEA8](https://user-images.githubusercontent.com/68365423/199870940-08b604c8-53d0-4876-b5bc-728fa8ec3000.jpeg)
 4. The app is now added to your homescreen as a separate app!
+## Issues
+Has a large ui bar on top when playing games.
+![9820E404-957F-47B6-8746-D318F9634443](https://user-images.githubusercontent.com/68365423/199873018-c1b36097-2af3-4447-9309-944f2378ae9e.png)
+When exiting app, the sound stops. You have to close the app in the app switcher and reopen it to fix.
